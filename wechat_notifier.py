@@ -21,7 +21,7 @@ logging.basicConfig(
 logger = logging.getLogger('wechat_notifier')
 
 # 企业微信Webhook配置（从环境变量获取）
-WECHAT_WEBHOOK = os.getenv('WECHAT_WEBHOOK', 'https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=2f594b04-eb03-42b6-ad41-ff148bd57183')
+WECHAT_WEBHOOK = os.getenv('WECHAT_WEBHOOK', 'https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=7d7da6be-a190-4169-994e-8938f091e98b')
 
 # 交易时段配置（北京时间）
 TRADING_HOURS = {
